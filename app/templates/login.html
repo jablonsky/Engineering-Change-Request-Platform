@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="login-section py-5">
+    <div class="container py-lg-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6 col-xl-5">
+                <div class="login-card shadow-sm">
+                    <div class="mb-4">
+                        <span class="section-label">Secure access</span>
+                        <h1 class="h2 fw-bold mt-2 mb-2">Sign in</h1>
+                        <p class="text-secondary mb-0">Access Engineering Change Requests and approval records.</p>
+                    </div>
+
+                    <form method="post" novalidate>
+                        {{ form.hidden_tag() }}
+
+                        <div class="mb-3">
+                            {{ form.email.label(class='form-label fw-semibold') }}
+                            {{ form.email(class='form-control form-control-lg', placeholder='name@company.com', autocomplete='email') }}
+                            {% for error in form.email.errors %}
+                                <div class="text-danger small mt-1">{{ error }}</div>
+                            {% endfor %}
+                        </div>
+
+                        <div class="mb-3">
+                            {{ form.password.label(class='form-label fw-semibold') }}
+                            {{ form.password(class='form-control form-control-lg', placeholder='Enter your password', autocomplete='current-password') }}
+                            {% for error in form.password.errors %}
+                                <div class="text-danger small mt-1">{{ error }}</div>
+                            {% endfor %}
+                        </div>
+
+                        <div class="form-check mb-4">
+                            {{ form.remember_me(class='form-check-input') }}
+                            {{ form.remember_me.label(class='form-check-label') }}
+                        </div>
+
+                        {{ form.submit(class='btn btn-primary btn-lg w-100') }}
+                    </form>
+
+                    <div class="login-note mt-4">
+                        No account yet?
+                        <a href="{{ url_for('register') }}" class="fw-semibold">Create one here</a>.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

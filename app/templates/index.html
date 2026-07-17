@@ -1,0 +1,111 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="hero-section">
+    <div class="container py-5">
+        <div class="row align-items-center gy-5 py-lg-5">
+            <div class="col-lg-7">
+                <span class="section-label">Engineering governance platform</span>
+
+                <h1 class="display-4 fw-bold mt-3 mb-4">
+                    Manage technical change with structure, evidence and accountability.
+                </h1>
+
+                <p class="lead hero-copy mb-4">
+                    Create, assess, approve and close Engineering Change Requests for
+                    enterprise, manufacturing and OT infrastructure.
+                </p>
+
+                <div class="d-flex flex-column flex-sm-row gap-3">
+                    <a class="btn btn-primary btn-lg px-4" href="{{ url_for('login') }}">
+                        Sign in to continue
+                    </a>
+                    <a class="btn btn-outline-secondary btn-lg px-4" href="#workflow">
+                        View workflow
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="status-panel shadow-sm">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <div>
+                            <p class="text-uppercase small fw-semibold text-secondary mb-1">
+                                Platform status
+                            </p>
+                            <h2 class="h4 mb-0">Initial application build</h2>
+                        </div>
+                        <span class="status-badge">Active</span>
+                    </div>
+
+                    <div class="status-row">
+                        <span>Application skeleton</span>
+                        <strong>Complete</strong>
+                    </div>
+                    <div class="status-row">
+                        <span>Bootstrap interface</span>
+                        <strong>Ready</strong>
+                    </div>
+                    <div class="status-row">
+                        <span>User authentication</span>
+                        <strong>In progress</strong>
+                    </div>
+                    <div class="status-row border-0 pb-0">
+                        <span>Change workflow</span>
+                        <strong>Planned</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="workflow" class="workflow-section py-5">
+    <div class="container py-4">
+        <div class="row mb-4">
+            <div class="col-lg-8">
+                <span class="section-label">Core workflow</span>
+                <h2 class="fw-bold mt-2">One controlled path from request to closure</h2>
+                <p class="text-secondary mb-0">
+                    The platform will keep the important engineering questions visible
+                    throughout the complete change lifecycle.
+                </p>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-xl-3">
+                <div class="workflow-card h-100">
+                    <span class="workflow-number">01</span>
+                    <h3 class="h5">Request</h3>
+                    <p>Record the proposed change, business reason and affected systems.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-xl-3">
+                <div class="workflow-card h-100">
+                    <span class="workflow-number">02</span>
+                    <h3 class="h5">Assess</h3>
+                    <p>Review technical impact, operational risk and required evidence.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-xl-3">
+                <div class="workflow-card h-100">
+                    <span class="workflow-number">03</span>
+                    <h3 class="h5">Approve</h3>
+                    <p>Capture accountable decisions before implementation begins.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-xl-3">
+                <div class="workflow-card h-100">
+                    <span class="workflow-number">04</span>
+                    <h3 class="h5">Verify</h3>
+                    <p>Confirm results, rollback readiness and formal change closure.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

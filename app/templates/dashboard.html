@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="hero-section py-5">
+    <div class="container py-lg-4">
+        <div class="row align-items-center gy-4">
+            <div class="col-lg-8">
+                <span class="section-label">Authenticated workspace</span>
+                <h1 class="display-5 fw-bold mt-3">Welcome, John Pitch</h1>
+                <p class="lead hero-copy mb-0">
+                    Your account is active. This protected dashboard is the starting point
+                    for Engineering Change Requests, reviews and approvals.
+                </p>
+            </div>
+            <div class="col-lg-4">
+                <div class="status-panel shadow-sm">
+                    <p class="text-uppercase small fw-semibold text-secondary mb-1">Signed-in account</p>
+                    <h2 class="h5 mb-3"> john.pitch@gmail.com</h2>
+                    <div class="status-row border-0 pb-0">
+                        <span>Role</span>
+                        <strong>Manufacturing Engineer</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="workflow-section py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="workflow-card h-100">
+                    <span class="workflow-number">01</span>
+                    <h2 class="h5">Create request</h2>
+                    <p class="mb-0">The next module will add the structured Engineering Change Request form.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="workflow-card h-100">
+                    <span class="workflow-number">02</span>
+                    <h2 class="h5">My changes</h2>
+                    <p class="mb-0">Track drafts, submitted requests and implementation status.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="workflow-card h-100">
+                    <span class="workflow-number">03</span>
+                    <h2 class="h5">Approvals</h2>
+                    <p class="mb-0">Review pending decisions and preserve accountable evidence.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

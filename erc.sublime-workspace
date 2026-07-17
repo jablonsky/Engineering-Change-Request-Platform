@@ -1,0 +1,1236 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"logi",
+				"login_view"
+			],
+			[
+				"Logi",
+				"LoginManager"
+			],
+			[
+				"val",
+				"validate_on_submit"
+			],
+			[
+				"miss",
+				"missing_columns"
+			],
+			[
+				"frame",
+				"frame_number"
+			],
+			[
+				"dat",
+				"datetime"
+			],
+			[
+				"def",
+				"default"
+			],
+			[
+				"setFi",
+				"setFixedWidth"
+			],
+			[
+				"ex",
+				"exec"
+			],
+			[
+				"QDia",
+				"QDialog"
+			],
+			[
+				"a",
+				"argv"
+			],
+			[
+				"protoco",
+				"protocol_counts"
+			],
+			[
+				"protoc",
+				"protocol_chart_available"
+			],
+			[
+				"get_protoco",
+				"get_protocol_counts_from_packet_index"
+			],
+			[
+				"curren",
+				"current_user"
+			],
+			[
+				"user",
+				"user_id"
+			],
+			[
+				"file",
+				"file_status"
+			],
+			[
+				"st",
+				"stdout"
+			],
+			[
+				"rea",
+				"read_csv"
+			],
+			[
+				"std",
+				"stdout"
+			],
+			[
+				"Packe",
+				"PacketIndexResult"
+			],
+			[
+				"case_",
+				"case_id"
+			],
+			[
+				"out",
+				"output_path"
+			],
+			[
+				"valid",
+				"validate_on_submit"
+			],
+			[
+				"repo",
+				"report_form"
+			],
+			[
+				"uplo",
+				"upload_form"
+			],
+			[
+				"upl",
+				"upload_form"
+			],
+			[
+				"re",
+				"render_template"
+			],
+			[
+				"boo",
+				"bool"
+			],
+			[
+				"chec",
+				"check_tshark"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"contents": "raf@raf:~/Insync/email.jablonsky@gmail.com/Google Drive/1-Python Projects/Engineering-Request-Change-1.0.0$ source ~/.virtualenvs/ec​‌​\nr/bin/activate\n(ecr) raf@raf:~/Insync/email.jablonsky@gmail.com/Google Drive/1-Python Projects/Engineering-Request-Change-1.0.0$ flask run\n * Debug mode: off\nWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.\n * Running on http://127.0.0.1:5000\nPress CTRL+C to quit\n127.0.0.1 - - [18/Jul/2026 00:14:09] \"GET / HTTP/1.1\" 200 -\n127.0.0.1 - - [18/Jul/2026 00:14:10] \"GET /static/css/main.css HTTP/1.1\" 304 -\n127.0.0.1 - - [18/Jul/2026 00:14:10] \"GET /favicon.ico HTTP/1.1\" 404 -\n^C(ecr) raf@raf:~/Insync/email.jablonsky@gmail.com/Google Drive/1-Python Projects/Engineering-Request-Change-1.0.0$ \n(ecr) raf@raf:~/Insync/email.jablonsky@gmail.com/Google Drive/1-Python Projects/Engineering-Request-Change-1.0.0$ pip install gunico​‌​\nrn\nCollecting gunicorn\n  Downloading gunicorn-26.0.0-py3-none-any.whl.metadata (5.4 kB)\nCollecting packaging (from gunicorn)\n  Using cached packaging-26.2-py3-none-any.whl.metadata (3.5 kB)\nDownloading gunicorn-26.0.0-py3-none-any.whl (212 kB)\nUsing cached packaging-26.2-py3-none-any.whl (100 kB)\nInstalling collected packages: packaging, gunicorn\nSuccessfully installed gunicorn-26.0.0 packaging-26.2                                                                               \n(ecr) raf@raf:~/Insync/email.jablonsky@gmail.com/Google Drive/1-Python Projects/Engineering-Request-Change-1.0.0$ pip freeze > requi​‌​\nrements.txt \n(ecr) raf@raf:~/Insync/email.jablonsky@gmail.com/Google Drive/1-Python Projects/Engineering-Request-Change-1.0.0$ ",
+			"settings":
+			{
+				"buffer_size": 1678,
+				"line_ending": "Unix",
+				"name": "raf@raf: ~/Insync/email.jablonsky@gmail.com/Google Drive/1-Python Projects/Engineering-Request-Change-1.0.0",
+				"scratch": true
+			},
+			"undo_stack":
+			[
+				[
+					138,
+					2,
+					"terminus_render",
+					null,
+					"AwAAAKgCAAAAAAAAqgIAAAAAAAAAAAAAqAIAAAAAAAAbAwAAAAAAAAIAAABeQxsDAAAAAAAAHAMAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAqAIAAAAAAACoAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					140,
+					1,
+					"terminus_render",
+					null,
+					"AwAAABwDAAAAAAAAHQMAAAAAAAAAAAAAHQMAAAAAAACOAwAAAAAAAAAAAACOAwAAAAAAAI8DAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAHAMAAAAAAAAcAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					142,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAkAMAAAAAAAByAAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQg",
+					"AQAAAAAAAAABAAAAjwMAAAAAAACPAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					144,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAkQMAAAAAAABzAAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcA",
+					"AQAAAAAAAAABAAAAkAMAAAAAAACQAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					146,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAkgMAAAAAAAB0AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGk",
+					"AQAAAAAAAAABAAAAkQMAAAAAAACRAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					148,
+					1,
+					"terminus_render",
+					null,
+					"AgAAAB0DAAAAAAAAkgMAAAAAAAB1AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwkgMAAAAAAACTAwAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAkgMAAAAAAACSAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					150,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAlAMAAAAAAAB2AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIA",
+					"AQAAAAAAAAABAAAAkwMAAAAAAACTAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					152,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAlQMAAAAAAAB3AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGk",
+					"AQAAAAAAAAABAAAAlAMAAAAAAACUAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					154,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAlgMAAAAAAAB4AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGlu",
+					"AQAAAAAAAAABAAAAlQMAAAAAAACVAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					156,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAlwMAAAAAAAB5AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGlucw",
+					"AQAAAAAAAAABAAAAlgMAAAAAAACWAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					158,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAmAMAAAAAAAB6AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGluc3Q",
+					"AQAAAAAAAAABAAAAlwMAAAAAAACXAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					160,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAmQMAAAAAAAB7AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGluc3Rh",
+					"AQAAAAAAAAABAAAAmAMAAAAAAACYAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					162,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAmgMAAAAAAAB8AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGluc3RhbA",
+					"AQAAAAAAAAABAAAAmQMAAAAAAACZAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					164,
+					1,
+					"terminus_render",
+					null,
+					"AgAAAB0DAAAAAAAAmgMAAAAAAAB9AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGluc3RhbGyaAwAAAAAAAJsDAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAmgMAAAAAAACaAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					166,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAnAMAAAAAAAB+AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGluc3RhbGwg",
+					"AQAAAAAAAAABAAAAmwMAAAAAAACbAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					168,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAnQMAAAAAAAB/AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGluc3RhbGwgZw",
+					"AQAAAAAAAAABAAAAnAMAAAAAAACcAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					170,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAngMAAAAAAACAAAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGluc3RhbGwgZ3U",
+					"AQAAAAAAAAABAAAAnQMAAAAAAACdAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					172,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAnwMAAAAAAACBAAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGluc3RhbGwgZ3Vu",
+					"AQAAAAAAAAABAAAAngMAAAAAAACeAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					174,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAB0DAAAAAAAAoAMAAAAAAACCAAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGluc3RhbGwgZ3VuaQ",
+					"AQAAAAAAAAABAAAAnwMAAAAAAACfAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					176,
+					1,
+					"terminus_render",
+					null,
+					"BQAAAB0DAAAAAAAApAMAAAAAAACDAAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGluc3RhbGwgZ3VuaWOkAwAAAAAAAKUDAAAAAAAAAAAAAKUDAAAAAAAApQMAAAAAAAAAAAAApQMAAAAAAACmAwAAAAAAAAAAAAClAwAAAAAAAKUDAAAAAAAAAQAAACA",
+					"AQAAAAAAAAABAAAAoAMAAAAAAACgAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					178,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAKUDAAAAAAAApgMAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAApQMAAAAAAAClAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					180,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAKUDAAAAAAAApwMAAAAAAAABAAAAcg",
+					"AQAAAAAAAAABAAAApgMAAAAAAACmAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					182,
+					10,
+					"terminus_render",
+					null,
+					"FwAAAKcDAAAAAAAAqAMAAAAAAAAAAAAAqAMAAAAAAAC7AwAAAAAAAAAAAAC7AwAAAAAAALwDAAAAAAAAAAAAALwDAAAAAAAA/AMAAAAAAAAAAAAA/AMAAAAAAAD9AwAAAAAAAAAAAAD9AwAAAAAAACEEAAAAAAAAAAAAACEEAAAAAAAAIgQAAAAAAAAAAAAAIgQAAAAAAABiBAAAAAAAAAAAAABiBAAAAAAAAGMEAAAAAAAAAAAAAGMEAAAAAAAAmAQAAAAAAAAAAAAAmAQAAAAAAACZBAAAAAAAAAAAAACZBAAAAAAAAM4EAAAAAAAAAAAAAM4EAAAAAAAAzwQAAAAAAAAAAAAAzwQAAAAAAAABBQAAAAAAAAAAAAABBQAAAAAAAAIFAAAAAAAAAAAAAAIFAAAAAAAAPAUAAAAAAAAAAAAAPAUAAAAAAACGBQAAAAAAAAAAAAA8BQAAAAAAADwFAAAAAAAASgAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgAgUAAAAAAAA3BQAAAAAAAIoAAAAgICDilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilbrilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIHilIEgMS8yIFtndW5pY29ybl03BQAAAAAAAIYFAAAAAAAAAAAAAIYFAAAAAAAAhwUAAAAAAAAAAAAAhwUAAAAAAAD4BQAAAAAAAAAAAAD4BQAAAAAAAPkFAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAApwMAAAAAAACnAwAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					184,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAIcFAAAAAAAA+gUAAAAAAAByAAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQg",
+					"AQAAAAAAAAABAAAA+QUAAAAAAAD5BQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					186,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAIcFAAAAAAAA+wUAAAAAAABzAAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcA",
+					"AQAAAAAAAAABAAAA+gUAAAAAAAD6BQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					188,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAIcFAAAAAAAA/AUAAAAAAAB0AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGk",
+					"AQAAAAAAAAABAAAA+wUAAAAAAAD7BQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					190,
+					1,
+					"terminus_render",
+					null,
+					"AgAAAIcFAAAAAAAA/AUAAAAAAAB1AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlw/AUAAAAAAAD9BQAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA/AUAAAAAAAD8BQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					192,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAIcFAAAAAAAA/gUAAAAAAAB2AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIA",
+					"AQAAAAAAAAABAAAA/QUAAAAAAAD9BQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					194,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAIcFAAAAAAAA/wUAAAAAAAB3AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGY",
+					"AQAAAAAAAAABAAAA/gUAAAAAAAD+BQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					196,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAIcFAAAAAAAAAAYAAAAAAAB4AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGZy",
+					"AQAAAAAAAAABAAAA/wUAAAAAAAD/BQAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					198,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAIcFAAAAAAAAAQYAAAAAAAB5AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGZyZQ",
+					"AQAAAAAAAAABAAAAAAYAAAAAAAAABgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					200,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAIcFAAAAAAAAAgYAAAAAAAB6AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGZyZWU",
+					"AQAAAAAAAAABAAAAAQYAAAAAAAABBgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					202,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAIcFAAAAAAAAAwYAAAAAAAB7AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGZyZWV6",
+					"AQAAAAAAAAABAAAAAgYAAAAAAAACBgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					204,
+					1,
+					"terminus_render",
+					null,
+					"AgAAAIcFAAAAAAAAAwYAAAAAAAB8AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGZyZWV6ZQMGAAAAAAAABAYAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAAwYAAAAAAAADBgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					206,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAIcFAAAAAAAABQYAAAAAAAB9AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGZyZWV6ZSA",
+					"AQAAAAAAAAABAAAABAYAAAAAAAAEBgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					208,
+					1,
+					"terminus_render",
+					null,
+					"AgAAAIcFAAAAAAAABQYAAAAAAAB+AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGZyZWV6ZSA+BQYAAAAAAAAGBgAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAABQYAAAAAAAAFBgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					210,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAIcFAAAAAAAABwYAAAAAAAB/AAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGZyZWV6ZSA+IA",
+					"AQAAAAAAAAABAAAABgYAAAAAAAAGBgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					212,
+					1,
+					"terminus_render",
+					null,
+					"AQAAAIcFAAAAAAAACAYAAAAAAACAAAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGZyZWV6ZSA+IHI",
+					"AQAAAAAAAAABAAAABwYAAAAAAAAHBgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					214,
+					1,
+					"terminus_render",
+					null,
+					"BAAAAIcFAAAAAAAADgYAAAAAAACBAAAAKGVjcikgcmFmQHJhZjp+L0luc3luYy9lbWFpbC5qYWJsb25za3lAZ21haWwuY29tL0dvb2dsZSBEcml2ZS8xLVB5dGhvbiBQcm9qZWN0cy9FbmdpbmVlcmluZy1SZXF1ZXN0LUNoYW5nZS0xLjAuMCQgcGlwIGZyZWV6ZSA+IHJlDgYAAAAAAAAPBgAAAAAAAAAAAAAPBgAAAAAAABoGAAAAAAAAAAAAABoGAAAAAAAAGwYAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAACAYAAAAAAAAIBgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					216,
+					2,
+					"terminus_render",
+					null,
+					"AwAAABsGAAAAAAAAHAYAAAAAAAAAAAAAHAYAAAAAAACNBgAAAAAAAAAAAACNBgAAAAAAAI4GAAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAGwYAAAAAAAAbBgAAAAAAAAAAAAAAAPC/"
+				]
+			]
+		},
+		{
+			"file": "requirements.txt",
+			"settings":
+			{
+				"buffer_size": 400,
+				"line_ending": "Unix"
+			}
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+		[
+			[
+				[
+					"Packages/Python/Python.sublime-build",
+					""
+				],
+				[
+					"Packages/Python/Python.sublime-build",
+					"Syntax Check"
+				]
+			],
+			[
+				"Packages/Python/Python.sublime-build",
+				""
+			]
+		]
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"termi",
+				"Terminus: Open Default Shell in Tab (View)"
+			],
+			[
+				"term",
+				"Terminus: Open Default Shell in Tab (View)"
+			],
+			[
+				"termin",
+				"Terminus: Open Default Shell in Tab (View)"
+			],
+			[
+				"ter",
+				"Terminus: Open Default Shell in Tab (View)"
+			],
+			[
+				"ins",
+				"Package Control: Install Package"
+			],
+			[
+				"inst",
+				"Package Control: Install Package"
+			],
+			[
+				"remo",
+				"Package Control: Remove Package"
+			],
+			[
+				"insta",
+				"Package Control: Install Package"
+			],
+			[
+				"the",
+				"UI: Select Theme"
+			],
+			[
+				"terminu",
+				"Terminus: Open Default Shell in Tab (View)"
+			],
+			[
+				"terminal",
+				"Tint: New Terminal in Tab (split)"
+			],
+			[
+				"in",
+				"Package Control: Install Package"
+			],
+			[
+				"Ins",
+				"Package Control: Install Package"
+			],
+			[
+				"re",
+				"Package Control: Remove Package"
+			],
+			[
+				"Material Theme",
+				"Material Theme: Advanced configuration"
+			],
+			[
+				"Material Theme:",
+				"Material Theme: Advanced configuration"
+			],
+			[
+				"terminus: op",
+				"Terminus: Open Default Shell in Tab (View)"
+			],
+			[
+				"terminus: Op",
+				"Terminus: Open Default Shell in Panel"
+			],
+			[
+				"terminus",
+				"Terminus: Reset"
+			],
+			[
+				"live",
+				"Start Python Live Coding"
+			],
+			[
+				"Prefere",
+				"Preferences: LSP Settings"
+			],
+			[
+				"LSP",
+				"Preferences: LSP-pyright Settings"
+			],
+			[
+				"Pac",
+				"Package Control: Install Package"
+			],
+			[
+				"remove",
+				"Package Control: Remove Package"
+			],
+			[
+				"rem",
+				"Package Control: Remove Package"
+			],
+			[
+				"pac",
+				"Package Control: Remove Package"
+			],
+			[
+				"pa",
+				"Package Control: Remove Package"
+			],
+			[
+				"LSP:re",
+				"LSP: Restart Server"
+			],
+			[
+				"new",
+				"Codex: New Message"
+			],
+			[
+				"code",
+				"Codex: New Message"
+			],
+			[
+				"preferences: code",
+				"Preferences: Codex Key Bindings"
+			],
+			[
+				"Preferences",
+				"Preferences: Codex Settings"
+			],
+			[
+				"codex",
+				"Codex: New Message"
+			],
+			[
+				"pack",
+				"Package Control: Install Package"
+			],
+			[
+				"Package Control: ",
+				"Package Control: Install Package"
+			],
+			[
+				"icon",
+				"Zukan Icon Theme: Change Icon"
+			],
+			[
+				"mater",
+				"Material Theme: Configuration"
+			],
+			[
+				"instl",
+				"Package Control: Install Package"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 166.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/1-Python Projects/Engineering-Request-Change-1.0.0"
+	],
+	"file_history":
+	[
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/1-OT Network Lab/L3-Ether-Channel/sw-2-config.txt",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/1-OT Network Lab/L3-Ether-Channel/sw-1-config.txt",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/1-OT Network Lab/L3-Ether-Channel/routings.txt",
+		"/home/raf/.profile",
+		"/home/raf/Desktop/desktop_scale",
+		"/home/raf/Downloads/torrents/Wireshark Network Analysis (2nd Edition) by Laura Chappell EPUB/_ free audiobook version.txt",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/1-Python Projects/netsafe-auditor-1.0.0/.gitignore",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/1-OT Network Lab/README_OT_Network_Architecture_Lab.md",
+		"/home/raf/MEGA/BACKUPS/NetSafe Auditor 1.0/R-1023.txt",
+		"/home/raf/.virtualenvs/ecr/pyvenv.cfg",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/Engineering-Request-Change-1.0.0/app/templates/register.html",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/Engineering-Request-Change-1.0.0/app/forms.py",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/Engineering-Request-Change-1.0.0/app/__init__.py",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/Engineering-Request-Change-1.0.0/app/models.py",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/Engineering-Request-Change-1.0.0/app/routes.py",
+		"/home/raf/MEGA/.megaignore",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/Engineering-Request-Change-1.0.0/app/templates/base.html",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/Engineering-Request-Change-1.0.0/app/templates/dashboard.html",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/Engineering-Request-Change-1.0.0/config.py",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/Engineering-Request-Change-1.0.0/app/templates/login.html",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/Engineering-Request-Change-1.0.0/pyrightconfig.json",
+		"/home/raf/MEGA/Engineering-Change-Request-1.0.0/archive/ecr_login_module/README-LOGIN-MODULE.md",
+		"/home/raf/MEGA/Engineering-Change-Request-1.0.0/archive/ecr_login_module/README-FIRST-TEMPLATE.md",
+		"/home/raf/MEGA/Engineering-Change-Request-1.0.0/app/__init__.py",
+		"/home/raf/MEGA/Engineering-Change-Request-1.0.0/app/routes.py",
+		"/home/raf/MEGA/Engineering-Change-Request-1.0.0/config.py",
+		"/home/raf/MEGA/Engineering-Change-Request-1.0.0/run.py",
+		"/home/raf/MEGA/Engineering-Change-Request-1.0.0/app/templates/index.html",
+		"/home/raf/MEGA/Engineering-Change-Request-1.0.0/app/templates/base.html",
+		"/home/raf/MEGA/Engineering-Change-Request-1.0.0/app/templates/login.html",
+		"/home/raf/MEGA/Engineering-Change-Request-1.0.0/app/static/css/main.css",
+		"/home/raf/MEGA/Engineering-Change-Request-1.0.0/README.md.save",
+		"/home/raf/MEGA/Engineering-Change-Request-1.0.0/app/ecr/routes.py",
+		"/home/raf/MEGA/python-space/exceptions.py",
+		"/home/raf/MEGA/python-space/learning.py",
+		"/home/raf/.config/sublime-text/Packages/py_exceptions.py",
+		"/home/raf/.config/sublime-text/Packages/One Dark Material - Theme/schemes/OneDark.tmTheme",
+		"/home/raf/.config/sublime-text/Packages/User/OneDark.sublime-color-scheme",
+		"/home/raf/MEGA/Packet-Insight-1.0/app/forms.py",
+		"/home/raf/MEGA/Packet-Insight-1.0/app/routes.py",
+		"/home/raf/MEGA/Packet-Insight-1.0/config.py",
+		"/home/raf/MEGA/Packet-Insight-1.0/app/analysis/csv_extract.py",
+		"/home/raf/backup_zotero.sh",
+		"/home/raf/MEGA/PyQt6-Qt/WindowObjectsOriented.py",
+		"/home/raf/MEGA/PyQt6-Qt/QDialogWindow.py",
+		"/home/raf/MEGA/PyQt6-Qt/QMainWindow.py",
+		"/home/raf/MEGA/PyQt6-Qt/maywindow_widget.py",
+		"/home/raf/.config/sublime-text/Packages/User/Preferences.sublime-settings",
+		"/home/raf/.config/sublime-text/Packages/Material Theme/Preferences.sublime-settings",
+		"/home/raf/MEGA/Packet-Insight-1.0/app/models.py",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/1-Python/pyloops.py",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/1-Python/Fundamentals/python-fundamentals-main/06 - Strings/03 - Common String Methods/Common String Methods.ipynb",
+		"/home/raf/MEGA/python-learning/learning.py",
+		"/home/raf/MEGA/Packet-Insight-1.0/app/templates/case_detail.html",
+		"/home/raf/MEGA/Packet-Insight-1.0/app/static/css/main.css",
+		"/home/raf/MEGA/Packet-Insight-1.0/app/analysis/plots.py",
+		"/home/raf/MEGA/Packet-Insight-1.0/app/analysis/pcap_extract.py",
+		"/home/raf/scanme.nmap.org.xlm",
+		"/home/raf/MEGA/Packet-Insight-1.0/pyrightconfig.json",
+		"/home/raf/MEGA/Packet-Insight-1.0/app/analysis/__init__.py",
+		"/home/raf/MEGA/Packet-Insight-1.0/app/templates/dashboard.html",
+		"/home/raf/.cache/sublime-text/Package Storage/LSP-pyright/language-server/node_modules/pyright/dist/typeshed-fallback/stubs/seaborn/seaborn/__init__.pyi",
+		"/home/raf/MEGA/Packet-Insight-1.0/.venv/lib/python3.12/site-packages/seaborn/__init__.py",
+		"/home/raf/MEGA/Packet-Insight-1.0/app/templates/Archive/dashboard_00C.html",
+		"/home/raf/MEGA/Packet-Insight-1.0/app/templates/Archive/new_case.html",
+		"/home/raf/MEGA/Packet-Insight-1.0/app/templates/base.html",
+		"/home/raf/MEGA/Packet-Insight-1.0/packetinsight.py",
+		"/home/raf/MEGA/Packet-Insight-1.0/app/templates/Archive/dashboard_00B.html",
+		"/home/raf/MEGA/netdocs 0.0.x/app/templates/base.html",
+		"/home/raf/MEGA/BACKUPS/AutomateNet-1.0/AutomateNet.py",
+		"/home/raf/.vscode/argv.json",
+		"/home/raf/MEGA/Jupyter Notebook/PCAP-lab/scripts/pcap_to_parquet.py",
+		"/home/raf/.config/sublime-text/Packages/Terminal/Terminal.sublime-settings",
+		"/home/raf/.config/sublime-text/Packages/User/Terminal.sublime-settings",
+		"/home/raf/.config/sublime-text/Packages/User/Default (Linux).sublime-keymap",
+		"/home/raf/.config/sublime-text/Packages/Default/Default (Linux).sublime-keymap",
+		"/home/raf/.config/sublime-text/Packages/User/Dracula.sublime-color-scheme",
+		"/home/raf/.config/sublime-text/Packages/Dracula Color Scheme/Dracula.tmTheme",
+		"/home/raf/MEGA/Jupyter Notebook/PCAP-lab/pcap_to_parquet.py",
+		"/home/raf/.config/sublime-text/Packages/User/python-jupyter.sublime-build",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/4-My Notes/Obsidian/ML/.obsidian/snippets/pdf-night.css",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/4-My Notes/Obsidian/ML/.obsidian/snippets/pdf_view.css",
+		"/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/4-My Notes/Obsidian/Networking/.obsidian/snippets/pdf_view.css",
+		"/home/raf/Desktop/pdf-night.css",
+		"/home/raf/MEGA/NetDOE Analyser/version 0.0.1/main.py",
+		"/home/raf/MEGA/Jupyter Notebook/Alex Hagmann/wireshark_sim.py",
+		"/home/raf/MEGA/NetDOE Analyser/.venv-3-9/lib/python3.9/site-packages/netmiko/enterasys/enterasys_ssh.py",
+		"/home/raf/MEGA/NetDOE Analyser/.venv-3-9/lib/python3.9/site-packages/invoke/terminals.py"
+	],
+	"find":
+	{
+		"height": 63.0
+	},
+	"find_in_files":
+	{
+		"height": 0.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"    \n",
+			"\t"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": true,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1678,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								1678,
+								1678
+							]
+						],
+						"settings":
+						{
+							"__vi_external_disable": true,
+							"auto_complete": false,
+							"auto_complete_commit_on_tab": false,
+							"bracket_highlighter.busy": false,
+							"bracket_highlighter.clone_locations":
+							{
+							},
+							"bracket_highlighter.ignore": true,
+							"bracket_highlighter.locations":
+							{
+								"close":
+								{
+								},
+								"icon":
+								{
+								},
+								"open":
+								{
+								},
+								"unmatched":
+								{
+								}
+							},
+							"bracket_highlighter.regions":
+							[
+								"bh_angle",
+								"bh_angle_center",
+								"bh_angle_open",
+								"bh_angle_close",
+								"bh_angle_content",
+								"bh_c_define",
+								"bh_c_define_center",
+								"bh_c_define_open",
+								"bh_c_define_close",
+								"bh_c_define_content",
+								"bh_curly",
+								"bh_curly_center",
+								"bh_curly_open",
+								"bh_curly_close",
+								"bh_curly_content",
+								"bh_default",
+								"bh_default_center",
+								"bh_default_open",
+								"bh_default_close",
+								"bh_default_content",
+								"bh_double_quote",
+								"bh_double_quote_center",
+								"bh_double_quote_open",
+								"bh_double_quote_close",
+								"bh_double_quote_content",
+								"bh_regex",
+								"bh_regex_center",
+								"bh_regex_open",
+								"bh_regex_close",
+								"bh_regex_content",
+								"bh_round",
+								"bh_round_center",
+								"bh_round_open",
+								"bh_round_close",
+								"bh_round_content",
+								"bh_single_quote",
+								"bh_single_quote_center",
+								"bh_single_quote_open",
+								"bh_single_quote_close",
+								"bh_single_quote_content",
+								"bh_square",
+								"bh_square_center",
+								"bh_square_open",
+								"bh_square_close",
+								"bh_square_content",
+								"bh_tag",
+								"bh_tag_center",
+								"bh_tag_open",
+								"bh_tag_close",
+								"bh_tag_content",
+								"bh_unmatched",
+								"bh_unmatched_center",
+								"bh_unmatched_open",
+								"bh_unmatched_close",
+								"bh_unmatched_content"
+							],
+							"color_scheme": "Terminus.hidden-color-scheme",
+							"default_dir": "/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/1-OT Network Lab/L3-Ether-Channel",
+							"draw_centered": false,
+							"draw_indent_guides": false,
+							"draw_unicode_white_space": false,
+							"draw_white_space": "none",
+							"gutter": false,
+							"highlight_line": false,
+							"is_widget": true,
+							"lsp_uri": "buffer:47",
+							"result_base_dir": "/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/1-Python Projects/Engineering-Request-Change-1.0.0",
+							"result_file_regex": null,
+							"result_line_regex": null,
+							"rulers":
+							[
+								88,
+								500
+							],
+							"scroll_past_end": true,
+							"syntax": "Terminus View.sublime-syntax",
+							"terminus.highlight_counter": 16,
+							"terminus_view": true,
+							"terminus_view.args":
+							{
+								"auto_close": true,
+								"cancellable": false,
+								"cmd":
+								[
+									"/bin/bash",
+									"-i",
+									"-l"
+								],
+								"cwd": "/home/raf/Insync/email.jablonsky@gmail.com/Google Drive/1-Python Projects/Engineering-Request-Change-1.0.0",
+								"default_title": "Login Shell",
+								"env":
+								{
+									"LANG": "en_GB.UTF-8",
+									"PROMPT_TOOLKIT_COLOR_DEPTH": "DEPTH_8_BIT",
+									"TERM": "xterm-256color",
+									"TERMINUS_SUBLIME": "1",
+									"TERM_PROGRAM": "Terminus-Sublime"
+								},
+								"file_regex": null,
+								"line_regex": null,
+								"panel_name": "Terminus",
+								"reactivable": true,
+								"show_in_panel": null,
+								"tag": null,
+								"timeit": false,
+								"title": null,
+								"view_settings":
+								{
+								}
+							},
+							"terminus_view.cancellable": false,
+							"terminus_view.key.ctrl+k": true,
+							"terminus_view.key.ctrl+p": true,
+							"terminus_view.natural_keyboard": true,
+							"terminus_view.reactivable": true,
+							"terminus_view.tag": null,
+							"terminus_view.viewport_y": 2.0,
+							"word_wrap": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 2.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"stack_multiselect": false,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "requirements.txt",
+					"selected": true,
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 400,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								0,
+								0
+							]
+						],
+						"settings":
+						{
+							"bracket_highlighter.busy": false,
+							"bracket_highlighter.locations":
+							{
+								"close":
+								{
+								},
+								"icon":
+								{
+								},
+								"open":
+								{
+								},
+								"unmatched":
+								{
+								}
+							},
+							"bracket_highlighter.regions":
+							[
+								"bh_angle",
+								"bh_angle_center",
+								"bh_angle_open",
+								"bh_angle_close",
+								"bh_angle_content",
+								"bh_c_define",
+								"bh_c_define_center",
+								"bh_c_define_open",
+								"bh_c_define_close",
+								"bh_c_define_content",
+								"bh_curly",
+								"bh_curly_center",
+								"bh_curly_open",
+								"bh_curly_close",
+								"bh_curly_content",
+								"bh_default",
+								"bh_default_center",
+								"bh_default_open",
+								"bh_default_close",
+								"bh_default_content",
+								"bh_double_quote",
+								"bh_double_quote_center",
+								"bh_double_quote_open",
+								"bh_double_quote_close",
+								"bh_double_quote_content",
+								"bh_regex",
+								"bh_regex_center",
+								"bh_regex_open",
+								"bh_regex_close",
+								"bh_regex_content",
+								"bh_round",
+								"bh_round_center",
+								"bh_round_open",
+								"bh_round_close",
+								"bh_round_content",
+								"bh_single_quote",
+								"bh_single_quote_center",
+								"bh_single_quote_open",
+								"bh_single_quote_close",
+								"bh_single_quote_content",
+								"bh_square",
+								"bh_square_center",
+								"bh_square_open",
+								"bh_square_close",
+								"bh_square_content",
+								"bh_tag",
+								"bh_tag_center",
+								"bh_tag_open",
+								"bh_tag_close",
+								"bh_tag_content",
+								"bh_unmatched",
+								"bh_unmatched_center",
+								"bh_unmatched_open",
+								"bh_unmatched_close",
+								"bh_unmatched_content"
+							],
+							"lsp_uri": "file:///home/raf/Insync/email.jablonsky%40gmail.com/Google%20Drive/1-Python%20Projects/Engineering-Request-Change-1.0.0/requirements.txt",
+							"syntax": "Packages/Text/Plain text.tmLanguage"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"stack_multiselect": false,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 63.0
+	},
+	"input":
+	{
+		"height": 117.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.LSP Log Panel":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.Terminus":
+	{
+		"height": 194.0,
+		"history":
+		[
+		]
+	},
+	"output.Terminus 2":
+	{
+		"height": 425.0,
+		"history":
+		[
+		]
+	},
+	"output.codex":
+	{
+		"height": 564.0,
+		"history":
+		[
+		]
+	},
+	"output.codex_input":
+	{
+		"height": 368.0,
+		"history":
+		[
+		]
+	},
+	"output.diagnostics":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.exec":
+	{
+		"height": 396.0,
+		"history":
+		[
+			"raf",
+			"rafix",
+			"raf",
+			"ls"
+		]
+	},
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.mdpopups":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "Packages/Python/Python.sublime-build",
+	"project": "erc.sublime-project",
+	"replace":
+	{
+		"height": 122.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"termin",
+				".venv-3-9/lib/python3.9/site-packages/invoke/terminals.py"
+			],
+			[
+				"term",
+				".venv-3-9/lib/python3.9/site-packages/invoke/terminals.py"
+			]
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 575.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 437.0
+	},
+	"select_symbol":
+	{
+		"height": 355.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 592.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+		"lsp_show_inlay_hints": false
+	},
+	"show_minimap": true,
+	"show_open_files": true,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 271.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
