@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="admin-section py-5">
+    <div class="container py-lg-4">
+        <div class="admin-card shadow-sm">
+            <div class="d-flex flex-column flex-md-row justify-content-between gap-3 mb-4">
+                <div>
+                    <span class="section-label">Super user control</span>
+                    <h1 class="h2 fw-bold mt-2 mb-1">Manage user roles</h1>
+                    <p class="text-secondary mb-0">
+                        Promote users to admin, remove admin access, or manage super user privileges.
+                    </p>
+                </div>
+                <div>
+                    <a href="{{ url_for('dashboard') }}" class="btn btn-outline-secondary">
+                        Back to dashboard
+                    </a>
+                </div>
+            </div>
+
+            <div class="login-note mb-4">
+                You are signed in as <strong>{{ current_user.name }} {{ current_user.surname }}</strong>.
+                Your own super user role is protected from changes on this page.
+            </div>
+
+            <div class="table-responsive">
+                <table class="table ecr-table align-middle mb-0">
+                    <thead>
+                        <tr>
+                            <th scope="col">User</th>
+                            <th scope="col">Email</th>
+                            <th scope="col">Current role</th>
+                            <th scope="col" class="text-end">Change role</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for user in users %}
+                            <tr>
+                                <td>
+                                    <strong>{{ user.name }} {{ user.surname }}</strong>
+                                    <div class="text-secondary small">User ID {{ user.id }}</div>
+                                </td>
+                                <td>{{ user.email }}</td>
+                                <td>
+                                    <span class="role-badge role-{{ user.role }}">
+                                        {{ user.role.replace('_', ' ')|title }}
+                                    </span>
+                                </td>
+                                <td class="text-end">
+                                    {% if user.id == current_user.id %}
+                                        <span class="text-secondary small">Protected current user</span>
+                                    {% else %}
+                                        <form method="post" class="role-form">
+                                            <input type="hidden" name="user_id" value="{{ user.id }}">
+                                            <select name="role" class="form-select form-select-sm">
+                                                <option value="user" {% if user.role == 'user' %}selected{% endif %}>User</option>
+                                                <option value="admin" {% if user.role == 'admin' %}selected{% endif %}>Admin</option>
+                                                <option value="super_user" {% if user.role == 'super_user' %}selected{% endif %}>Super user</option>
+                                            </select>
+                                            <button type="submit" class="btn btn-primary btn-sm">
+                                                Update
+                                            </button>
+                                        </form>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

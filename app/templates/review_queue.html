@@ -1,0 +1,73 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="review-section py-5">
+    <div class="container py-lg-4">
+        <div class="review-card shadow-sm">
+            <div class="d-flex flex-column flex-md-row justify-content-between gap-3 mb-4">
+                <div>
+                    <span class="section-label">Review workflow</span>
+                    <h1 class="h2 fw-bold mt-2 mb-1">Submitted ECR review queue</h1>
+                    <p class="text-secondary mb-0">
+                        These Engineering Change Requests have been submitted and are waiting for review.
+                    </p>
+                </div>
+                <div>
+                    <a href="{{ url_for('dashboard') }}" class="btn btn-outline-secondary">
+                        Back to dashboard
+                    </a>
+                </div>
+            </div>
+
+            {% if submitted_ecrs %}
+                <div class="table-responsive">
+                    <table class="table ecr-table align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th scope="col">ECR</th>
+                                <th scope="col">Status</th>
+                                <th scope="col">Created</th>
+                                <th scope="col" class="text-end">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for ecr in submitted_ecrs %}
+                                <tr>
+                                    <td>
+                                        <a href="{{ url_for('ecr_detail', ecr_id=ecr.id) }}" class="ecr-title-link">
+                                            {{ ecr.title }}
+                                        </a>
+                                        <div class="ecr-number">
+                                            ECR-{{ '%04d'|format(ecr.id) }}
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <span class="ecr-status-badge">
+                                            {{ ecr.status|capitalize }}
+                                        </span>
+                                    </td>
+                                    <td>
+                                        {{ ecr.created_at.strftime('%d %b %Y') }}
+                                    </td>
+                                    <td class="text-end">
+                                        <a href="{{ url_for('ecr_detail', ecr_id=ecr.id) }}" class="btn btn-outline-primary btn-sm">
+                                            Open review
+                                        </a>
+                                    </td>
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            {% else %}
+                <div class="empty-ecr-state">
+                    <h2 class="h5 fw-bold">No submitted ECRs</h2>
+                    <p class="text-secondary mb-0">
+                        When users submit draft ECRs for review, they will appear here.
+                    </p>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</section>
+{% endblock %}

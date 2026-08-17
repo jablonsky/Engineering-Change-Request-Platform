@@ -25,24 +25,36 @@
 
             <div class="collapse navbar-collapse" id="mainNavigation">
                 <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-                    
-
-                    
+                    {% if current_user.is_authenticated %}
                         <li class="nav-item">
                             <a class="nav-link" href="{{ url_for('dashboard') }}">Dashboard</a>
                         </li>
-                       
+                        {% if current_user.role in ['admin', 'super_user'] %}
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('review_queue') }}">Review queue</a>
+                            </li>
+                        {% endif %}
+                        {% if current_user.role == 'super_user' %}
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ url_for('manage_users') }}">Manage users</a>
+                            </li>
+                        {% endif %}
                         <li class="nav-item">
-                            <a class="btn btn-outline-light btn-sm px-3" href="{{ url_for('index') }}">Sign out</a>
+                            <span class="nav-link navbar-user">
+                                {{ current_user.name }} {{ current_user.surname }}
+                            </span>
                         </li>
-                
+                        <li class="nav-item">
+                            <a class="btn btn-outline-light btn-sm px-3" href="{{ url_for('logout') }}">Sign out</a>
+                        </li>
+                    {% else %}
                         <li class="nav-item">
                             <a class="nav-link" href="{{ url_for('register') }}">Create account</a>
                         </li>
                         <li class="nav-item">
                             <a class="btn btn-outline-light btn-sm px-3" href="{{ url_for('login') }}">Sign in</a>
                         </li>
-                    
+                    {% endif %}
                 </ul>
             </div>
         </div>
