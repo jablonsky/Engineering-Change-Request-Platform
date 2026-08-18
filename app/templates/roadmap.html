@@ -1,0 +1,329 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="roadmap-hero documentation-hero">
+    <div class="container py-5">
+        <div class="row align-items-center gy-5 py-lg-5">
+            <div class="col-lg-7">
+                <span class="section-label">Working project documentation</span>
+
+                <h1 class="display-4 fw-bold mt-3 mb-4">
+                    Engineering Change Request Platform
+                </h1>
+
+                <p class="lead hero-copy mb-4">
+                    Engineering change governance for network and OT infrastructure.
+                    This page explains the project vision, current position, MVP scope,
+                    planned development phases and future direction.
+                </p>
+
+                <div class="d-flex flex-column flex-sm-row gap-3">
+                    <a class="btn btn-primary btn-lg px-4" href="{{ url_for('index') }}">
+                        Back to home
+                    </a>
+                    <a class="btn btn-outline-secondary btn-lg px-4" href="{{ url_for('workflow') }}">
+                        View workflow
+                    </a>
+                    <a class="btn btn-outline-secondary btn-lg px-4" href="{{ url_for('login') }}">
+                        Sign in
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="roadmap-status-panel documentation-meta">
+                    <p class="text-uppercase small fw-semibold text-secondary mb-2">
+                        Document control
+                    </p>
+                    <h2 class="h4 mb-4">Active working document</h2>
+
+                    <div class="doc-meta-row">
+                        <span>Initial version</span>
+                        <strong>0.1</strong>
+                    </div>
+                    <div class="doc-meta-row">
+                        <span>Date established</span>
+                        <strong>13 July 2026</strong>
+                    </div>
+                    <div class="doc-meta-row">
+                        <span>Current focus</span>
+                        <strong>Foundation build</strong>
+                    </div>
+                    <div class="doc-meta-row border-0 pb-0">
+                        <span>Public purpose</span>
+                        <strong>Project reference</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="documentation-section py-5">
+    <div class="container py-4">
+        <div class="documentation-layout">
+            <aside class="documentation-sidebar">
+                <span class="section-label">Contents</span>
+                <a href="#purpose">Purpose</a>
+                <a href="#position">Current position</a>
+                <a href="#vision">Vision and scope</a>
+                <a href="#mvp">Version 1.0 MVP</a>
+                <a href="#workflow-summary">Workflow states</a>
+                <a href="#data-design">Database direction</a>
+                <a href="#architecture">Architecture</a>
+                <a href="#release-roadmap">Development roadmap</a>
+                <a href="#future">Future features</a>
+                <a href="#decisions">Decisions</a>
+            </aside>
+
+            <div class="documentation-content">
+                <article id="purpose" class="doc-card">
+                    <span class="section-label">Document purpose</span>
+                    <h2>Controlled direction of the project</h2>
+                    <p>
+                        This documentation defines the controlled direction of the Engineering
+                        Change Request Platform. It converts brainstorming notes into a practical
+                        project specification that can be implemented gradually, understood step by
+                        step, and used as evidence of engineering and software-development discipline.
+                    </p>
+                    <p>
+                        The project is intentionally being built from scratch as a learning and
+                        portfolio project. Code should remain clear enough to explain, test and
+                        improve. A feature is not considered complete only because it works; its
+                        purpose, design decision, data flow and limitations should also be understood.
+                    </p>
+                </article>
+
+                <article id="position" class="doc-card">
+                    <span class="section-label">Current project position</span>
+                    <h2>Foundation work and visual direction</h2>
+                    <p>
+                        The project currently has a basic Flask application structure, installed
+                        dependencies, Git version control and an approved visual direction. The
+                        interface uses a bright, modern and professional engineering style with blue,
+                        pink and purple gradients, rounded cards and soft shadows.
+                    </p>
+                    <div class="doc-status-grid">
+                        <div><strong>Application structure</strong><span>Flask project foundation in place</span></div>
+                        <div><strong>Visual template</strong><span>Modern gradient design approved</span></div>
+                        <div><strong>Public pages</strong><span>Landing, workflow and roadmap pages progressing</span></div>
+                        <div><strong>Development focus</strong><span>Authentication, database and role handling</span></div>
+                    </div>
+                </article>
+
+                <article id="vision" class="doc-card">
+                    <span class="section-label">1 – Project vision and scope</span>
+                    <h2>Controlled, traceable, validated and auditable change</h2>
+                    <p>
+                        The Engineering Change Request Platform is a Flask-based web application for
+                        controlling, reviewing and recording engineering changes affecting network and
+                        operational technology infrastructure.
+                    </p>
+                    <p>
+                        The platform will provide a single structured record of what is proposed, why
+                        it is required, which assets are affected, who assessed and approved it, what
+                        risks exist, how the work will be implemented, how it can be reversed, and what
+                        evidence confirms the result.
+                    </p>
+                    <div class="doc-quote">
+                        Ensure every engineering change is controlled, traceable, validated and auditable.
+                    </div>
+                    <h3>Problem statement</h3>
+                    <p>
+                        Many engineering environments still manage changes through email, spreadsheets,
+                        shared folders, informal approvals, drawings and individual knowledge. This makes
+                        it difficult to determine the current status of a change, identify affected assets,
+                        prove approval, or reconstruct what happened after an incident.
+                    </p>
+                    <p>
+                        Network and OT changes can affect production availability, safety, cybersecurity,
+                        quality and regulatory compliance. The platform applies engineering governance
+                        principles to these changes rather than treating them as ordinary IT tickets.
+                    </p>
+                </article>
+
+                <article id="mvp" class="doc-card">
+                    <span class="section-label">2 – Minimum viable product</span>
+                    <h2>Version 1.0 governance MVP</h2>
+                    <p>
+                        Version 1.0 will be a complete governance MVP. It will include authentication,
+                        basic role-based access, creation and approval of ECRs, audit history, a simple
+                        risk assessment, affected asset records, closure evidence and a small dashboard.
+                    </p>
+                    <div class="doc-two-column">
+                        <div>
+                            <h3>Functional requirements</h3>
+                            <ul class="doc-list">
+                                <li>Log in and log out securely.</li>
+                                <li>View an appropriate dashboard.</li>
+                                <li>Create an ECR in Draft status.</li>
+                                <li>Edit or delete a Draft ECR.</li>
+                                <li>Submit an ECR for approval.</li>
+                                <li>Approve, reject or return an ECR with a recorded comment.</li>
+                                <li>Record implementation notes and evidence.</li>
+                                <li>Record validation and closure information.</li>
+                                <li>View all status transitions in an audit history.</li>
+                                <li>Link one or more assets to an ECR.</li>
+                                <li>Complete a simple engineering risk assessment.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3>Initial MVP excludes</h3>
+                            <ul class="doc-list">
+                                <li>Direct management of production network devices.</li>
+                                <li>Live monitoring, SIEM or network-management functions.</li>
+                                <li>Automatic approval or rejection of changes.</li>
+                                <li>Direct exposure of the home or laboratory network.</li>
+                                <li>Advanced topology discovery or packet analysis.</li>
+                                <li>AI-assisted recommendations before governance is stable.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="workflow-summary" class="doc-card">
+                    <span class="section-label">4 – Engineering Change Request workflow</span>
+                    <h2>Initial workflow states</h2>
+                    <div class="doc-flow">
+                        <div>Draft</div><span>→</span><div>Submitted</div><span>→</span><div>Approved</div><span>→</span><div>Implemented</div><span>→</span><div>Closed</div>
+                    </div>
+                    <div class="doc-two-column mt-4">
+                        <div>
+                            <h3>Normal states</h3>
+                            <p>
+                                Draft records can be edited by their owner. Submission confirms that the
+                                request is ready for review. Approval authorises implementation, but does
+                                not prove success. Implementation records what actually changed. Closure
+                                confirms validation and evidence are complete.
+                            </p>
+                        </div>
+                        <div>
+                            <h3>Exception states</h3>
+                            <p>
+                                Rejected, returned and cancelled records must keep their reason in the
+                                audit history. Rejection or cancellation should never remove earlier
+                                submission or review history.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="doc-note">
+                        Each transition should record the ECR identifier, old status, new status,
+                        user, date/time and comment or reason.
+                    </div>
+                </article>
+
+                <article id="data-design" class="doc-card">
+                    <span class="section-label">5 – Database design</span>
+                    <h2>Small schema, explicit relationships, preserved history</h2>
+                    <div class="doc-two-column">
+                        <div>
+                            <h3>Design principles</h3>
+                            <ul class="doc-list">
+                                <li>Use explicit relationships and foreign keys.</li>
+                                <li>Preserve history instead of overwriting governance records.</li>
+                                <li>Keep the first schema small and extend through migrations.</li>
+                                <li>Avoid storing derived values when they can be calculated reliably.</li>
+                                <li>Use UTC timestamps in the database.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3>Tables by release</h3>
+                            <ul class="doc-list">
+                                <li>Version 0.1: Users</li>
+                                <li>Version 0.2: EngineeringChanges</li>
+                                <li>Version 0.3: ECRHistory</li>
+                                <li>Version 0.4: RiskAssessments</li>
+                                <li>Version 0.5: Assets and EngineeringChangeAssets</li>
+                                <li>Version 1.0: Evidence or Attachments, optional SystemVersion</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article id="architecture" class="doc-card">
+                    <span class="section-label">6–7 – Architecture and deployment</span>
+                    <h2>Compact application first, modular expansion later</h2>
+                    <p>
+                        The application should grow only when functionality requires it. The early
+                        structure may remain compact with models, routes, forms, templates and static
+                        files. When authentication and ECR functionality become large enough, Blueprints
+                        can separate auth, main, ECR, assets, risk, reporting and collector features.
+                    </p>
+                    <div class="doc-status-grid">
+                        <div><strong>Local lab</strong><span>Development and engineering test platform.</span></div>
+                        <div><strong>Public demonstration</strong><span>Portfolio version with fictional or sanitised data.</span></div>
+                        <div><strong>Security boundary</strong><span>No direct inbound access to the home or laboratory network.</span></div>
+                        <div><strong>Release flow</strong><span>Development → Testing → Stable demonstration release.</span></div>
+                    </div>
+                </article>
+
+                <article id="release-roadmap" class="doc-card">
+                    <span class="section-label">8 – Development roadmap</span>
+                    <h2>Chronological release plan</h2>
+                    <p>
+                        Every release should be small enough to understand, test and explain. A fully
+                        working ECR workflow is more valuable than many partially implemented modules.
+                    </p>
+
+                    <div class="doc-release-list">
+                        <div class="doc-release active"><span>Version 0.1</span><h3>Authentication Foundation</h3><p>Objective: establish a secure and understandable user foundation.</p><ul><li>User model, SQLite database and migration</li><li>Password hashing, login form, login and logout routes</li><li>Protected routes, initial role field and authentication-flow explanation</li></ul></div>
+                        <div class="doc-release active"><span>Version 0.2</span><h3>Basic ECR</h3><p>Objective: allow an engineer to create and manage a Draft ECR.</p><ul><li>EngineeringChange model and automatic change number</li><li>Create, view, edit and delete Draft ECRs</li><li>My Changes list, requester and timestamp recording</li></ul></div>
+                        <div class="doc-release"><span>Version 0.3</span><h3>Approval and Audit History</h3><p>Objective: create a controlled review process.</p><ul><li>Submit action and manager approval</li><li>Rejection or return with comments</li><li>ECRHistory table, valid status transitions and read-only behaviour after submission</li></ul></div>
+                        <div class="doc-release"><span>Version 0.4</span><h3>Risk Assessment</h3><p>Objective: add a simple and explainable engineering risk process.</p><ul><li>Initial risk values and mitigation description</li><li>Residual risk values and calculated risk level</li><li>Visible risk summary on the ECR</li></ul></div>
+                        <div class="doc-release"><span>Version 0.5</span><h3>Asset Inventory and Relationships</h3><p>Objective: connect engineering changes to controlled assets.</p><ul><li>Asset model, asset list and detail pages</li><li>Ownership and criticality</li><li>EngineeringChangeAssets bridge table and affected-assets selection</li></ul></div>
+                        <div class="doc-release milestone"><span>Version 1.0</span><h3>Complete Governance MVP</h3><p>Objective: release a stable, portfolio-ready change governance application.</p><ul><li>Implementation and validation records</li><li>Evidence or attachment handling and closure process</li><li>Role-specific dashboard, demonstration data, tests and deployment documentation</li></ul></div>
+                    </div>
+                </article>
+
+                <article id="future" class="doc-card">
+                    <span class="section-label">9 – Future features</span>
+                    <h2>Deferred until the governance foundation is stable</h2>
+                    <p>
+                        Future features must support the core governance process. They should not turn
+                        the application into an uncontrolled collection of unrelated networking tools.
+                    </p>
+                    <div class="doc-feature-cloud">
+                        <span>Configuration backup and version history</span>
+                        <span>Configuration hash comparison and drift detection</span>
+                        <span>Netmiko collector framework</span>
+                        <span>CDP and LLDP discovery</span>
+                        <span>Topology mapping and dependency analysis</span>
+                        <span>Purdue Model and zone mapping</span>
+                        <span>IEC 62443 or CPwE-oriented compliance checks</span>
+                        <span>Wireshark CSV validation</span>
+                        <span>Governance-compliance metrics</span>
+                        <span>Evidence-completeness metrics</span>
+                        <span>Historical KPI snapshots and trend analysis</span>
+                        <span>Importable demonstration datasets</span>
+                        <span>Authenticated collector API</span>
+                        <span>AI-assisted review recommendations</span>
+                    </div>
+                    <div class="doc-major-phases">
+                        <div><strong>Version 2.x</strong><span>Configuration governance and Netmiko collectors</span></div>
+                        <div><strong>Version 3.x</strong><span>OT and network risk engine</span></div>
+                        <div><strong>Version 4.x</strong><span>CDP/LLDP topology intelligence</span></div>
+                        <div><strong>Version 5.x</strong><span>Traffic validation, compliance reporting and controlled AI assistance</span></div>
+                    </div>
+                </article>
+
+                <article id="decisions" class="doc-card">
+                    <span class="section-label">10 – Decisions and change log</span>
+                    <h2>Initial project decisions</h2>
+                    <div class="doc-decision-list">
+                        <div><strong>Decision 001 – Build from scratch for learning</strong><span>Progress may be slower, but each component should be explainable.</span></div>
+                        <div><strong>Decision 002 – Use a phased roadmap</strong><span>Authentication, ECR workflow, risk and assets are separated into smaller releases.</span></div>
+                        <div><strong>Decision 003 – Keep Version 1.0 focused on governance</strong><span>Collectors, topology, compliance and packet analysis are deferred.</span></div>
+                        <div><strong>Decision 004 – Separate laboratory and public demonstration</strong><span>The public site uses fictional or sanitised data and has no direct home-lab connection.</span></div>
+                        <div><strong>Decision 005 – Use human approval</strong><span>The system may highlight risk, but an authorised person makes the decision.</span></div>
+                        <div><strong>Decision 006 – Preserve status history</strong><span>Status transitions are written to history rather than inferred only from current status.</span></div>
+                    </div>
+                    <div class="doc-note mt-4">
+                        Change log: 13 July 2026 – Documentation version 0.1 established.
+                        Original brainstorming material reorganised into a controlled project structure.
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -87,6 +87,19 @@ def index():
 
 	return render_template('index.html')
 
+@app.route('/workflow')
+def workflow():
+
+	return render_template('workflow.html', title='Workflow Strategy')
+
+
+@app.route('/roadmap')
+def roadmap():
+
+	return render_template('roadmap.html', title='Project Roadmap')
+
+
+
 @app.route('/login', methods=['GET', 'POST'])
 def login():
 
@@ -397,4 +410,3 @@ def logout():
 	logout_user()
 	flash('You have been signed out.')
 	return redirect(url_for('index'))
-
