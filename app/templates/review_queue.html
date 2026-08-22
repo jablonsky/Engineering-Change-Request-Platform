@@ -7,9 +7,9 @@
             <div class="d-flex flex-column flex-md-row justify-content-between gap-3 mb-4">
                 <div>
                     <span class="section-label">Review workflow</span>
-                    <h1 class="h2 fw-bold mt-2 mb-1">Submitted ECR review queue</h1>
+                    <h1 class="h2 fw-bold mt-2 mb-1">ECR governance review queue</h1>
                     <p class="text-secondary mb-0">
-                        These Engineering Change Requests have been submitted and are waiting for review.
+                        Submitted and active Engineering Change Requests that need reviewer action.
                     </p>
                 </div>
                 <div>
@@ -19,13 +19,53 @@
                 </div>
             </div>
 
+            <form class="review-filter-panel mb-4" method="get" action="{{ url_for('review_queue') }}">
+                <div>
+                    <label class="form-label fw-semibold" for="status">Status</label>
+                    <select class="form-select" id="status" name="status">
+                        <option value="">All active statuses</option>
+                        <option value="submitted">Submitted</option>
+                        <option value="under_review">Under Review</option>
+                        <option value="approved">Approved</option>
+                        <option value="implemented">Implemented</option>
+                        <option value="verification_pending">Verification Pending</option>
+                        <option value="closed">Closed ECRs</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="form-label fw-semibold" for="limit">Show</label>
+                    <select class="form-select" id="limit" name="limit">
+                        <option value="">All review items</option>
+                        <option value="20">Last 20 added</option>
+                        <option value="50">Last 50 added</option>
+                        <option value="100">Last 100 added</option>
+                    </select>
+                </div>
+
+                <div class="review-filter-actions">
+                    <button type="submit" class="btn btn-primary">
+                        Apply filters
+                    </button>
+                    <a href="{{ url_for('review_queue') }}" class="btn btn-outline-secondary">
+                        Clear
+                    </a>
+                </div>
+
+                <p class="review-filter-note mb-0">
+                    Filters will help reviewers focus on the most urgent workflow stage when the queue becomes large.
+                </p>
+            </form>
+
             {% if submitted_ecrs %}
                 <div class="table-responsive">
                     <table class="table ecr-table align-middle mb-0">
                         <thead>
                             <tr>
                                 <th scope="col">ECR</th>
+                                <th scope="col">Owner</th>
                                 <th scope="col">Status</th>
+                                <th scope="col">Priority</th>
                                 <th scope="col">Created</th>
                                 <th scope="col" class="text-end">Action</th>
                             </tr>
@@ -42,8 +82,16 @@
                                         </div>
                                     </td>
                                     <td>
-                                        <span class="ecr-status-badge">
-                                            {{ ecr.status|capitalize }}
+                                        {{ ecr.owner.name }} {{ ecr.owner.surname }}
+                                    </td>
+                                    <td>
+                                        <span class="ecr-status-badge status-{{ ecr.status }}">
+                                            {{ status_label(ecr.status) }}
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="ecr-priority-badge priority-{{ ecr.priority }}">
+                                            {{ ecr.priority|capitalize }}
                                         </span>
                                     </td>
                                     <td>
@@ -61,9 +109,9 @@
                 </div>
             {% else %}
                 <div class="empty-ecr-state">
-                    <h2 class="h5 fw-bold">No submitted ECRs</h2>
+                    <h2 class="h5 fw-bold">No active review items</h2>
                     <p class="text-secondary mb-0">
-                        When users submit draft ECRs for review, they will appear here.
+                        Submitted or in-progress ECRs will appear here for governance review.
                     </p>
                 </div>
             {% endif %}

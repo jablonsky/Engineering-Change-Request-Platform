@@ -3,6 +3,7 @@ from token import OP
 from typing import Optional
 import sqlalchemy as sa
 import sqlalchemy.orm as so
+from sqlalchemy.orm import Mapped
 from app import db
 from werkzeug.security import generate_password_hash, check_password_hash
 from flask_login import UserMixin
@@ -70,9 +71,11 @@ class EngineeringChangeRequest(db.Model):
     title: so.Mapped[str] = so.mapped_column(sa.String(140))
     reason: so.Mapped[str] = so.mapped_column(sa.Text())
     status: so.Mapped[str] = so.mapped_column(sa.String(30), default='draft')
+    priority: so.Mapped[str] = so.mapped_column(sa.String(20), default='medium')
 
     created_at: so.Mapped[datetime] = so.mapped_column(sa.DateTime(timezone=True), default=lambda: datetime.now(timezone.utc))
     user_id: so.Mapped[int] = so.mapped_column(sa.ForeignKey(User.id))
+    owner: so.Mapped[User] = so.relationship('User', foreign_keys=[user_id])
 
     def __repr__(self):
         return f'<ECR {self.title}>'
@@ -84,6 +87,8 @@ class ECRAttachment(db.Model):
     original_filename: so.Mapped[str] = so.mapped_column(sa.String(255))
     stored_filename: so.Mapped[str] = so.mapped_column(sa.String(255))
     file_type: so.Mapped[str] = so.mapped_column(sa.String(80))
+    stage_at_upload: so.Mapped[str] = so.mapped_column(sa.String(80), default='unknown')
+    
 
     upload_at: so.Mapped[datetime] = so.mapped_column(
         sa.DateTime(timezone=True),
@@ -99,4 +104,47 @@ class ECRAttachment(db.Model):
 
     
 
+class ECRComment(db.Model):
+    id: so.Mapped[int] = so.mapped_column(primary_key=True)
 
+    body: so.Mapped[str] = so.mapped_column(sa.Text())
+    created_at: so.Mapped[datetime] = so.mapped_column(sa.DateTime(timezone=True),
+                                                       default=lambda: datetime.now(timezone.utc))
+
+    ecr_id: so.Mapped[int] = so.mapped_column(
+        sa.ForeignKey(EngineeringChangeRequest.id))
+
+    user_id: so.Mapped[int] = so.mapped_column(
+        sa.ForeignKey(User.id)
+    )
+
+    author: so.Mapped[User] = so.relationship('User', foreign_keys=[user_id])
+
+    def __repr__(self) -> str:
+        return f'<ECRComment {self.id} for ECR {self.ecr_id}>'
+
+
+class ECRAuditLog(db.Model):
+    id: so.Mapped[int] = so.mapped_column(primary_key=True)
+
+    action: so.Mapped[str] = so.mapped_column(sa.String(80))
+    detail: so.Mapped[str] = so.mapped_column(sa.Text())
+
+    old_status: so.Mapped[Optional[str]] = so.mapped_column(sa.String(30))  
+    new_status: so.Mapped[Optional[str]] = so.mapped_column(sa.String(30))  
+
+    created_at: so.Mapped[datetime] = so.mapped_column(
+        sa.DateTime(timezone=True), default=lambda: datetime.now(timezone.utc)
+    )
+
+    ecr_id: so.Mapped[int] = so.mapped_column(sa.ForeignKey(EngineeringChangeRequest.id))
+    user_id: so.Mapped[int] = so.mapped_column(sa.ForeignKey(User.id))
+    actor: so.Mapped[User] = so.relationship('User', foreign_keys=[user_id])
+
+    def __repr__(self) -> str:
+        return f'<ECRAuditLog {self.action} for ECR {self.ecr_id}>'
+
+
+    
+
+    

@@ -138,7 +138,7 @@
                                     </td>
                                     <td>
                                         <span class="ecr-status-badge">
-                                            {{ ecr.status|capitalize }}
+                                            {{ status_label(ecr.status) }}
                                         </span>
                                     </td>
                                     <td>
@@ -198,7 +198,7 @@
                 <div class="workflow-card h-100">
                     <span class="workflow-number">01</span>
                     <h2 class="h5">Create request</h2>
-                    <p>The next module will add the structured Engineering Change Request form.</p>
+                    <p>Create a draft ECR and attach the first evidence file.</p>
                     <a class="workflow-link" href="{{ url_for('create_ecr') }}">Create new ECR</a>
                 </div>
             </div>
@@ -207,7 +207,7 @@
                     <span class="workflow-number">02</span>
                     <h2 class="h5">My changes</h2>
                     <p>Track drafts, submitted requests and implementation status.</p>
-                    <a class="workflow-link" href="#">Coming soon</a>
+                    <a class="workflow-link" href="#">Visible in your ECR list</a>
                 </div>
             </div>
             <div class="col-md-4">
@@ -215,7 +215,11 @@
                     <span class="workflow-number">03</span>
                     <h2 class="h5">Approvals</h2>
                     <p>Review pending decisions and preserve accountable evidence.</p>
-                    <a class="workflow-link" href="#">Coming soon</a>
+                    {% if current_user.role in ['admin', 'super_user'] %}
+                        <a class="workflow-link" href="{{ url_for('review_queue') }}">Open review queue</a>
+                    {% else %}
+                        <a class="workflow-link" href="#">Reviewer access required</a>
+                    {% endif %}
                 </div>
             </div>
         </div>

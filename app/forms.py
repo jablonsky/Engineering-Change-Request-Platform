@@ -1,6 +1,7 @@
 from flask_wtf import FlaskForm
 from flask_wtf.file import FileAllowed, FileField, FileRequired
-from wtforms import BooleanField, PasswordField, StringField, SubmitField, TextAreaField
+from werkzeug.exceptions import LengthRequired
+from wtforms import BooleanField, PasswordField, StringField, SelectField, SubmitField, TextAreaField
 from wtforms.validators import DataRequired, Email, Optional, ValidationError, EqualTo, Length, URL
 import sqlalchemy as sa
 from app import db
@@ -68,6 +69,20 @@ class EngineerProfileForm(FlaskForm):
 class ECRForm(FlaskForm):
      title = StringField('Change title', validators=[DataRequired(), Length(max=140)])
      reason = TextAreaField('Reason for change', validators=[DataRequired(), Length(max=2000)])
+
+     priority = SelectField(
+          'Priority',
+          choices = [
+               ('low', 'Low'),
+               ('medium', 'Medium'),
+               ('high', 'High'),
+               ('critical', 'Critical')
+          ],
+          default='medium',
+          validators=[DataRequired()]
+     )
+
+
      attachment = FileField(
           'Attachment', 
           validators=[FileAllowed(['jpg','jpeg','png','webp','pdf','doc', 'docx', 'xls', 'xlsx', 'csv', 'txt'],
@@ -76,3 +91,7 @@ class ECRForm(FlaskForm):
 
      submit = SubmitField('Create ECR')
 
+class ECRCommentForm(FlaskForm):
+     body = TextAreaField('Add comment', validators=[DataRequired(),Length(max=1200)])
+     submit = SubmitField('Add comment')
+     

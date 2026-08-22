@@ -47,6 +47,17 @@
                         </div>
 
                         <div class="mb-4">
+                            {{ form.priority.label(class='form-label fw-semibold') }}
+                            {{ form.priority(class='form-select form-select-lg') }}
+                            <div class="form-text">
+                                Update the priority while the ECR is still in draft.
+                            </div>
+                            {% for error in form.priority.errors %}
+                                <div class="text-danger small mt-1">{{ error }}</div>
+                            {% endfor %}
+                        </div>
+
+                        <div class="mb-4">
                             {{ form.attachment.label(class='form-label fw-semibold') }}
                             {{ form.attachment(class='form-control form-control-lg') }}
                             <div class="form-text">
