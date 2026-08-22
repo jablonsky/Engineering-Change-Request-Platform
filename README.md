@@ -36,31 +36,70 @@ The first target is a focused Engineering Change Request workflow.
 
 ## Current Status
 
-The project is currently at the first skeleton stage.
+The project has moved beyond the first skeleton stage and is now a working governance MVP for Engineering Change Requests.
 
-Completed:
+Completed in the current version:
 
-- basic Flask project structure created
-- virtual environment configured
-- required Python packages installed
-- Git repository initialised
-- first project commit created
-- project pushed to GitHub
+- Flask application structure with database models, forms, routes, and templates
+- user registration and login
+- role-based access control for:
+  - `user`
+  - `manager`
+  - `admin`
+  - `super_user`
+- authenticated user dashboard
+- Engineering Change Request creation and editing
+- ECR priority tracking: low, medium, high, and critical
+- evidence and attachment uploads linked to ECR records
+- ECR detail page with status, priority, attachments, discussion, and history
+- reviewer workflow for admin and super user accounts
+- controlled ECR status lifecycle:
+  - draft
+  - submitted
+  - under review
+  - approved
+  - rejected
+  - implemented
+  - verification pending
+  - closed
+- comments and audit log records for ECR traceability
+- super user role management page
+- manager reporting access with a read-only reports page
+- graphical reporting summary showing:
+  - total ECRs
+  - open ECRs
+  - closed ECRs
+  - uploaded evidence files
+  - average time to close ECRs
+  - ECRs grouped by status
+  - ECRs grouped by priority
+  - recent ECR activity
+
+This version focuses on controlled change governance, evidence handling, workflow visibility, and simple management reporting.
 
 Current structure:
 
 ```text
-Engineering-Change-Request-1.0.0/
+Engineering-Change-Request-Platform1.0.0/
 │
 ├── app/
 │   ├── __init__.py
 │   ├── routes.py
 │   ├── forms.py
 │   ├── models.py
-│   └── static/
-│       └── css/
-│           └── main.css
+│   ├── static/
+│   │   └── css/
+│   │       └── main.css
+│   └── templates/
+│       ├── base.html
+│       ├── dashboard.html
+│       ├── ecr_detail.html
+│       ├── review_queue.html
+│       ├── reports.html
+│       └── manage_users.html
 │
+├── migrations/
+├── upload/
 ├── config.py
 ├── requirements.txt
 ├── run.py
