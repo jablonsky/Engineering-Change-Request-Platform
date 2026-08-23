@@ -1,8 +1,8 @@
-"""users table
+"""initial database structure
 
-Revision ID: b40585af9ba9
+Revision ID: 03780927b9d6
 Revises: 
-Create Date: 2026-07-12 18:43:41.455185
+Create Date: 2026-08-10 00:26:03.032448
 
 """
 from alembic import op
@@ -10,7 +10,7 @@ import sqlalchemy as sa
 
 
 # revision identifiers, used by Alembic.
-revision = 'b40585af9ba9'
+revision = '03780927b9d6'
 down_revision = None
 branch_labels = None
 depends_on = None
@@ -37,28 +37,16 @@ def upgrade():
     sa.Column('name', sa.String(length=64), nullable=False),
     sa.Column('surname', sa.String(length=64), nullable=False),
     sa.Column('email', sa.String(length=120), nullable=False),
-    sa.Column('password_hash', sa.String(length=256), nullable=True),
-    sa.Column('last_visit_time', sa.DateTime(timezone=True), nullable=True),
-    sa.Column('profile_image', sa.String(length=255), nullable=True),
-    sa.Column('job_title', sa.String(length=120), nullable=True),
-    sa.Column('department', sa.String(length=120), nullable=True),
-    sa.Column('company', sa.String(length=120), nullable=True),
-    sa.Column('location', sa.String(length=120), nullable=True),
-    sa.Column('engineering_focus', sa.String(length=255), nullable=True),
-    sa.Column('bio', sa.Text(), nullable=True),
-    sa.Column('current_project', sa.String(length=160), nullable=True),
-    sa.Column('project_goal', sa.String(length=255), nullable=True),
-    sa.Column('analysis_tools', sa.String(length=255), nullable=True),
-    sa.Column('report_signature', sa.Text(), nullable=True),
-    sa.Column('website', sa.String(length=255), nullable=True),
-    sa.Column('github', sa.String(length=255), nullable=True),
-    sa.Column('show_profile_publicly', sa.Boolean(), nullable=False),
+    sa.Column('password_hash', sa.String(length=256), nullable=False),
+    sa.Column('role', sa.String(length=30), nullable=False),
+    sa.Column('active', sa.Boolean(), nullable=False),
+    sa.Column('created_at', sa.DateTime(timezone=True), nullable=False),
     sa.PrimaryKeyConstraint('id')
     )
     with op.batch_alter_table('user', schema=None) as batch_op:
         batch_op.create_index(batch_op.f('ix_user_email'), ['email'], unique=True)
-        batch_op.create_index(batch_op.f('ix_user_name'), ['name'], unique=True)
-        batch_op.create_index(batch_op.f('ix_user_surname'), ['surname'], unique=True)
+        batch_op.create_index(batch_op.f('ix_user_name'), ['name'], unique=False)
+        batch_op.create_index(batch_op.f('ix_user_surname'), ['surname'], unique=False)
 
     # ### end Alembic commands ###
 

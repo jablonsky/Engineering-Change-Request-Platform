@@ -6,8 +6,9 @@ from flask_migrate import Migrate
 
 
 
-# create a flask application from the class
+# create a flask application from the class Flaks
 app = Flask(__name__)
+# Implement configuration from Config class created inside the config.py file
 app.config.from_object(Config)
 # SQL database settings , instance
 db = SQLAlchemy(app)
@@ -20,6 +21,6 @@ login.login_view = 'login'
 
 
 
-# intentionally at the end
+# intentionally added at the end
 from app import routes, models
 

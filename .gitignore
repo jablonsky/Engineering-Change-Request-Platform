@@ -23,3 +23,11 @@ app.db
 .vscode/
 .idea/
 .DS_Store
+# Local project data / user uploads
+database.db
+*.db
+upload/
+migration_backup/
+# Google Drive / editor workspace links
+*.gdlink
+*.code-workspace
