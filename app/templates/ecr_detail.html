@@ -107,6 +107,32 @@
                                 </button>
                             </div>
                         </form>
+
+                        <form class="ownership-transfer-panel mb-4" method="post" action="{{ url_for('transfer_ecr_owner', ecr_id=ecr.id) }}">
+                            <div>
+                                <h2 class="h6 fw-bold mb-1">Transfer ECR ownership</h2>
+                                <p class="text-secondary mb-0">
+                                    Reassign responsibility to one active owner. The original creator keeps view-only access.
+                                </p>
+                            </div>
+                            <div class="ownership-transfer-controls">
+                                <select class="form-select" name="new_owner_id" aria-label="New ECR owner" required>
+                                    <option value="">Select new owner</option>
+                                    {% for user in transfer_owner_candidates %}
+                                        <option value="{{ user.id }}">
+                                            {{ user.name }} {{ user.surname }} — {{ user.role.replace('_', ' ')|title }}
+                                        </option>
+                                    {% endfor %}
+                                </select>
+                                <button class="btn btn-outline-primary" type="submit">
+                                    Transfer owner
+                                </button>
+                            </div>
+                            <div class="ownership-transfer-note">
+                                Current owner: <strong>{{ ecr.owner.name }} {{ ecr.owner.surname }}</strong>.
+                                Previous delegated owners do not keep access after reassignment.
+                            </div>
+                        </form>
                     {% endif %}
 
                     <div class="ecr-detail-grid">
@@ -135,8 +161,12 @@
                                 </strong>
                             </div>
                             <div class="detail-row">
-                                <span>Owner</span>
+                                <span>Current owner</span>
                                 <strong>{{ ecr.owner.name }} {{ ecr.owner.surname }}</strong>
+                            </div>
+                            <div class="detail-row">
+                                <span>Original creator</span>
+                                <strong>{{ ecr.created_by.name }} {{ ecr.created_by.surname }}</strong>
                             </div>
                             <div class="detail-row border-0 pb-0">
                                 <span>Created</span>

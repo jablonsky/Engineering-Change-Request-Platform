@@ -80,7 +80,7 @@ def reports_required():
 
 def user_can_view_ecr(ecr):
 
-	return ecr.user_id == current_user.id or current_user.role in ['admin', 'super_user']
+	return ecr.user_id == current_user.id or ecr.created_by_user_id == current_user.id or current_user.role in ['admin', 'super_user']
 
 def get_accessible_ecr_or_redirect(ecr_id):
 	ecr = db.session.get(EngineeringChangeRequest, ecr_id)
@@ -293,7 +293,9 @@ def dashboard():
 		.group_by(ECRAttachment.ecr_id)
 	).all()
 
-	attachment_counts = dict(attachment_count_rows)
+	attachment_counts = dict(attachment_count_rows) #type: ignore
+
+
 
 
 
@@ -384,7 +386,7 @@ def reports():
 	priority_chart = []
 
 	for priority, label in priority_labels.items():
-		count = priority_counts.get(priority, 0)
+		count = priority_counts.get(priority, 0) # pyright: ignore
 		priority_chart.append({
 			'key': priority,
 			'label': label,
@@ -493,8 +495,10 @@ def create_ecr():
 			reason = form.reason.data,
 			status = 'draft',
 			priority=form.priority.data,
-			user_id=current_user.id
+			user_id=current_user.id,
+			created_by_user_id=current_user.id
 		)
+
 		db.session.add(ecr)
 		db.session.flush()
 		add_ecr_audit(ecr, 'created', 'ECR draft created.')
@@ -566,6 +570,18 @@ def ecr_detail(ecr_id):
 	if current_user.role in ['admin', 'super_user']:
 		available_transitions = ECR_REVIEW_TRANSITIONS.get(ecr.status, [])
 
+	transfer_owner_candidates = []
+	if current_user.role in ['admin', 'super_user'] and ecr.status != 'closed':
+		transfer_owner_candidates = db.session.scalars(
+			sa.select(User)
+			.where(
+				User.active == True,
+				User.role.in_(['admin', 'user']),
+				User.id != ecr.user_id
+			)
+			.order_by(User.surname, User.name)
+		).all()
+
 
 	return render_template(
         'ecr_detail.html',
@@ -575,7 +591,8 @@ def ecr_detail(ecr_id):
 		comments=comments,
 		audit_logs=audit_logs,
 		comment_form=ECRCommentForm(),
-		available_transitions=available_transitions
+		available_transitions=available_transitions,
+		transfer_owner_candidates=transfer_owner_candidates
     )
 
 @app.route('/ecr/<int:ecr_id>/attachment/<int:attachment_id>/open')
@@ -858,7 +875,62 @@ def update_ecr_priority(ecr_id):
 	flash(f'Priority updated to {new_priority.title()}')
 	return redirect(url_for('ecr_detail', ecr_id=ecr.id))
 
+
+@app.route('/ecr/<int:ecr_id>/transfer-owner', methods=['POST'])
+@login_required
+def transfer_ecr_owner(ecr_id):
+
+	if current_user.role not in ['admin', 'super_user']:
+		flash('Only admin or super user can transfer ECR ownership.')
+		return redirect(url_for('dashboard'))
+		
+	ecr = get_accessible_ecr_or_redirect(ecr_id)
+
+	if ecr is None:
+		return redirect(url_for('review_queue'))
+  
+	if ecr.status == 'closed':
+		flash('Closed ECR status cannot be changed.')
+		return redirect(url_for('ecr_detail', ecr_id=ecr.id))
+
+	new_owner_id = request.form.get('new_owner_id', type=int)
+	if new_owner_id is None:
+		flash('Please select a new owner.')
+		return redirect(url_for('ecr_detail', ecr_id=ecr.id))
 	
+	new_owner = db.session.get(User, new_owner_id)
+
+	if new_owner is None:
+		flash('Selected owner was not found.')
+		return redirect(url_for('ecr_detail', ecr_id=ecr.id))
+
+	if not new_owner.active:
+		flash('Selected owner is not active.')
+		return redirect(url_for('ecr_detail', ecr_id=ecr.id))
+
+	if new_owner.role in ['manager', 'super_user']:
+		flash('ECR ownership can only be transferred to an active user or admin.')
+		return redirect(url_for('ecr_detail', ecr_id=ecr.id))
+
+	if new_owner.id == ecr.user_id:
+		flash('Selected user is already the current owner.')
+		return redirect(url_for('ecr_detail', ecr_id=ecr.id))
+
+	old_owner = ecr.owner
+	ecr.user_id = new_owner.id
+
+	add_ecr_audit(
+		ecr,
+		'ownership_transferred', 
+		f'Ownership transferred from {old_owner.name} {old_owner.surname} to {new_owner.name} {new_owner.surname}.'
+	)
+
+	db.session.commit()
+	flash(f'ECR ownership transferred to {new_owner.name} {new_owner.surname}.')
+	return redirect(url_for('ecr_detail', ecr_id=ecr.id))
+
+	
+
 
 
 @app.route('/logout')

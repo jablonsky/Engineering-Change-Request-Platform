@@ -67,6 +67,12 @@
         </div>
     </nav>
 
+    <div class="demo-mode-banner" role="note" aria-label="Demo environment notice">
+        <div class="container d-flex flex-column flex-lg-row justify-content-between gap-2">
+            <strong>Demo environment only</strong>
+            <span>Disposable sample data may be reset at any time. Do not upload confidential, personal or production files.</span>
+        </div>
+    </div>
 
     <main>
         {% with messages = get_flashed_messages(with_categories=true) %}
@@ -92,6 +98,31 @@
         </div>
     </footer>
 
+    {% if request.endpoint in ['index', 'workflow', 'roadmap'] %}
+        <button class="back-to-top" type="button" aria-label="Back to top">
+            <span aria-hidden="true">↑</span>
+            <span>Top</span>
+        </button>
+    {% endif %}
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    {% if request.endpoint in ['index', 'workflow', 'roadmap'] %}
+        <script>
+            const backToTopButton = document.querySelector('.back-to-top');
+
+            if (backToTopButton) {
+                const toggleBackToTop = () => {
+                    backToTopButton.classList.toggle('is-visible', window.scrollY > 500);
+                };
+
+                window.addEventListener('scroll', toggleBackToTop, { passive: true });
+                toggleBackToTop();
+
+                backToTopButton.addEventListener('click', () => {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+        </script>
+    {% endif %}
 </body>
 </html>

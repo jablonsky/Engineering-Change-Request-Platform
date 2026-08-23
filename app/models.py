@@ -73,6 +73,9 @@ class EngineeringChangeRequest(db.Model):
     status: so.Mapped[str] = so.mapped_column(sa.String(30), default='draft')
     priority: so.Mapped[str] = so.mapped_column(sa.String(20), default='medium')
 
+    created_by_user_id: so.Mapped[int] = so.mapped_column(sa.ForeignKey('user.id'))
+    created_by: so.Mapped[User] = so.relationship('User', foreign_keys=[created_by_user_id])
+
     created_at: so.Mapped[datetime] = so.mapped_column(sa.DateTime(timezone=True), default=lambda: datetime.now(timezone.utc))
     user_id: so.Mapped[int] = so.mapped_column(sa.ForeignKey(User.id))
     owner: so.Mapped[User] = so.relationship('User', foreign_keys=[user_id])
